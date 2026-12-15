@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 163,
-    "timeDay": 128,
-    "timeWeek": 152,
-    "timeMonth": 162,
+    "timeDay": 150,
+    "timeWeek": 156,
+    "timeMonth": 160,
     "timeYear": 163,
     "dailyMinutesDown": {}
   },
@@ -23,18 +23,19 @@
     "icon": "https://status.distari.com/icon-192.png",
     "slug": "web-app",
     "status": "down",
-    "uptime": "99.23%",
-    "uptimeDay": "69.07%",
-    "uptimeWeek": "95.58%",
-    "uptimeMonth": "98.98%",
-    "uptimeYear": "99.23%",
-    "time": 113,
-    "timeDay": 95,
-    "timeWeek": 100,
-    "timeMonth": 106,
-    "timeYear": 113,
+    "uptime": "96.35%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "78.36%",
+    "uptimeMonth": "95.02%",
+    "uptimeYear": "96.35%",
+    "time": 114,
+    "timeDay": 189,
+    "timeWeek": 110,
+    "timeMonth": 108,
+    "timeYear": 114,
     "dailyMinutesDown": {
-      "2026-12-14": 445
+      "2026-12-15": 1192,
+      "2026-12-14": 989
     }
   },
   {
@@ -49,9 +50,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 147,
-    "timeDay": 138,
-    "timeWeek": 147,
-    "timeMonth": 151,
+    "timeDay": 139,
+    "timeWeek": 149,
+    "timeMonth": 152,
     "timeYear": 147,
     "dailyMinutesDown": {
       "2026-11-09": 20
