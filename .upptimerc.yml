@@ -13,7 +13,7 @@ sites:
   - name: Web app
     slug: web-app
     icon: https://status.distari.com/icon-192.png
-    url: https://distari.com/app.html
+    url: https://app.distari.com/
     maxResponseTime: 20000
   - name: API
     slug: api
